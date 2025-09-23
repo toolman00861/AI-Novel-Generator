@@ -10,11 +10,13 @@ namespace Ai_Novel_Generator.Service
     {
         private readonly ChapterService _chapterService;
         private readonly SummaryService _summaryService;
+        private readonly AIService _aiService;
 
-        public NovelService(ChapterService chapterService, SummaryService summaryService)
+        public NovelService(ChapterService chapterService, SummaryService summaryService, AIService aiService)
         {
             _chapterService = chapterService;
             _summaryService = summaryService;
+            _aiService = aiService;
         }
 
         /// <summary>
